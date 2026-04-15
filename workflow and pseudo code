@@ -1,0 +1,24 @@
+# workflow
+from ast import iter_fields
+from selectors import SelectSelector
+from time import thread_time_ns
+from turtledemo.penrose import start
+
+read and understand the problem requirements.
+identify the two tasks: Factorial amd Fibonacci
+understand how fibonacci works
+understand how factorial works
+Design the logic for both functions
+    test thr program using sample inputs
+    upload final program to GitHub
+
+    # pseudo code
+    start
+     Function factorial(n)
+    if n = = or n = 1
+        then
+return 1
+else
+   return n * factorial(n - 1)
+   end if
+end function
